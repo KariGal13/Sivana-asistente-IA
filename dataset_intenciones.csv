@@ -1,0 +1,147 @@
+texto,intencion
+"hola buenas tardes",saludo
+"hola como estan",saludo
+"buenos dias",saludo
+"holi",saludo
+"que tal mucho gusto",saludo
+"buenas noches",saludo
+"hola quiero pedir informes",saludo
+"hey hola",saludo
+"saludos",saludo
+"hola me puedes ayudar",saludo
+"adios gracias",despedida
+"muchas gracias nos vemos",despedida
+"bye",despedida
+"hasta luego",despedida
+"chao gracias por la info",despedida
+"listo seria todo gracias",despedida
+"nos vemos pronto",despedida
+"salir",despedida
+"ya me voy gracias",despedida
+"perfecto muchas gracias adios",despedida
+"cual es el precio de las clases",informacion
+"cuanto cuestan los paquetes",informacion
+"me das informacion de costos por favor",informacion
+"que paquetes manejan y cuanto valen",informacion
+"cuanto cuesta la clase prueba",informacion
+"precio de la clase personalizada",informacion
+"cuanto sale el paquete de 10 clases",informacion
+"tienen promociones o paquetes mensuales",informacion
+"quiero saber los precios y vigencia",informacion
+"me pasas la lista de precios",informacion
+"a que hora tienen clases",horarios
+"cuales son los horarios disponibles",horarios
+"tienen clases en la manana o en la tarde",horarios
+"a que hora abren y cierran",horarios
+"que horario manejan los sabados",horarios
+"cuanto dura cada clase",horarios
+"hay clase a las 7 de la manana",horarios
+"horarios de la tarde por favor",horarios
+"a que hora es la ultima clase",horarios
+"en que bloques tienen sesiones",horarios
+"donde estan ubicados",ubicacion
+"cual es la direccion del estudio",ubicacion
+"en que parte del pedregal estan",ubicacion
+"como llego a sivana",ubicacion
+"me pasas la ubicacion por favor",ubicacion
+"en que calle se encuentran",ubicacion
+"cual es su codigo postal y colonia",ubicacion
+"donde queda el estudio",ubicacion
+"tienen mapa o direccion exacta",ubicacion
+"por donde estan ubicados",ubicacion
+"tienen bano en el estudio",bano
+"hay sanitarios disponibles",bano
+"cuentan con bano para las clientas",bano
+"tienen tocador o lavabo",bano
+"puedo pasar al wc ahi",bano
+"hay bano en las instalaciones",bano
+"tienen servicio sanitario",bano
+"donde esta el bano",bano
+"tienen regaderas para banarse",ducha
+"hay duchas disponibles despues de entrenar",ducha
+"me puedo banar ahi saliendo de clase",ducha
+"cuentan con vestidor y regadera",ducha
+"tienen servicio de ducha",ducha
+"hay regaderas en el estudio",ducha
+"se puede tomar un bano con regadera",ducha
+"tienen vestidores con ducha",ducha
+"tienen estacionamiento",estacionamiento
+"donde puedo dejar mi coche",estacionamiento
+"cuentan con valet parking",estacionamiento
+"hay lugar para estacionarse",estacionamiento
+"a partir de que hora hay valet",estacionamiento
+"tienen aparcamiento propio",estacionamiento
+"es facil estacionarse ahi",estacionamiento
+"el estudio tiene parking",estacionamiento
+"que tipo de clases tienen",tipo
+"cuales son las clases que ofrecen",tipo
+"que variedad de entrenamientos manejan",tipo
+"me dices los nombres de las clases",tipo
+"que disciplinas dan en sivana",tipo
+"cuales son todas sus clases",tipo
+"que actividades tienen disponibles",tipo
+"que diferentes clases hay",tipo
+"que tan pesadas son las clases",intensidad
+"necesito experiencia previa para ir",intensidad
+"son de alta intensidad o para principiantes",intensidad
+"si nunca he hecho ejercicio puedo ir",intensidad
+"se adaptan los ejercicios a mi nivel",intensidad
+"que nivel de fuerza se necesita",intensidad
+"manejan intensidad baja y alta",intensidad
+"es apto para principiantes",intensidad
+"de que trata la clase de booty lab",booty
+"que se trabaja en booty lab",booty
+"quiero info sobre la clase de gluteo",booty
+"en booty lab se hace pierna",booty
+"como es la sesion de booty",booty
+"para pierna y gluteo que clase recomiendan",booty
+"explicame que es booty lab",booty
+"en que consiste booty lab",booty
+"que es sculpt body",sculpt
+"de que trata sculpt body",sculpt
+"en sculpt se trabaja todo el cuerpo",sculpt
+"como es la clase de cuerpo completo",sculpt
+"usan pesos ligeros en sculpt body",sculpt
+"quiero saber sobre sculpt",sculpt
+"explicame la clase sculpt body",sculpt
+"que ejercicios hacen en sculpt",sculpt
+"de que es la clase power beat",power
+"que se hace en power beat",power
+"power beat es con musica y cardio",power
+"como funciona la clase de cardio explosivo",power
+"quiero informacion de power beat",power
+"es muy intensa la clase de power beat",power
+"explicame que es power beat",power
+"para mejorar resistencia que es power beat",power
+"que es flow and core",flow
+"de que trata flow y core",flow
+"es de bajo impacto flow and core",flow
+"en flow se trabaja movilidad y abdomen",flow
+"como es la clase de estabilidad y postura",flow
+"quiero saber de flow core",flow
+"explicame la clase flow",flow
+"hay una clase mas tranquila de movilidad",flow
+"que es upper core and sweat",upper
+"de que trata la clase de tren superior",upper
+"donde trabajan brazo espalda y hombro",upper
+"explicame upper core sweat",upper
+"como es la clase de parte superior y abdomen",upper
+"quiero info de upper core",upper
+"en que clase se trabaja espalda y brazos",upper
+"que hacen en upper core and sweat",upper
+"que es la clase mom and baby",mom
+"puedo llevar a mi bebe a entrenar",mom
+"como funciona la clase para mamas y bebes",mom
+"hasta que edad aceptan bebes en mom and baby",mom
+"es necesario llevar fular o portabebe",mom
+"quiero info sobre entrenamiento postparto",mom
+"de que trata mom y baby",mom
+"puedo ir con mi bebe de 6 meses",mom
+"cual es la ventana de cancelacion",cancelacion
+"con cuanto tiempo puedo cancelar mi clase",cancelacion
+"que pasa si cancelo tarde una sesion",cancelacion
+"cual es la politica de cancelaciones",cancelacion
+"hasta que hora puedo reagendar sin perder la clase",cancelacion
+"si no puedo asistir como cancelo",cancelacion
+"cuantas horas antes debo avisar para cancelar",cancelacion
+"pierdo mi clase si cancelo el mismo dia",cancelacion
