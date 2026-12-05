@@ -20,16 +20,27 @@ st.set_page_config(
 )
 
 # Definimos la URL de la API Flask: primero busca en Secrets de Streamlit Cloud,
-# si no existe, usa localhost:5000 para pruebas en nuestra computadora.
-API_URL_DEFAULT = st.secrets.get("API_URL", os.getenv("API_URL", "http://127.0.0.1:5000"))
+# si no existe, debo usar localhost:5000 para pruebas en nuestra computadora.
+try:
+    API_URL_DEFAULT = st.secrets["API_URL"]
+except Exception:
+    API_URL_DEFAULT = os.getenv("API_URL", "http://127.0.0.1:5000")
 
-# ==============================================================================
+#============================================================================
 # 2. BARRA LATERAL: CONEXIÓN Y MONITOREO DEL SISTEMA
 # ==============================================================================
 with st.sidebar:
+    if os.path.exists("logo_sivana.jpg"):
+        st.image("logo_sivana.jpg", width=160)
     st.title("SIVANA Studio")
     st.caption("Asistente Multimodal de IA")
     st.divider()
+    st.info(
+        "✨ *SIVANA nace del lazo, la fuerza y la complicidad de tres mujeres: una madre y dos hijas "
+        "que creamos un refugio de luz y transformación, es el espacio donde el movimiento, el ritmo "
+        "y el entrenamiento físico de alta, media o baja intensidad se convierte en un ritual de "
+        "reconexión profunda.*"
+    )
 
     # Permitimos cambiar la URL de la API (útil para pegar el enlace de Cloudflare Tunnel)
     api_url = st.text_input("URL de la API Flask:", value=API_URL_DEFAULT).rstrip("/")
